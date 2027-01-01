@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+Testing/
+
+# Downloaded ONNX models (see README for download commands)
+models/*.onnx
+
+# Local saved pose data
+poses.db
+
+# IDEs & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS / OS metadata
+.DS_Store
+._*
+Thumbs.db
